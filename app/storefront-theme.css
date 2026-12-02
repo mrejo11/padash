@@ -178,7 +178,6 @@
 .storefront .thickness-options button.active { background:var(--brand-blue); border-color:var(--brand-blue); }
 .storefront .compare-table :is(th,td) { border-color:#d1e2ed; font-size:12px; }
 .storefront .compare-table tbody th { background:#edf6fc; }
-.storefront .compare-table-wrap { max-width:100%; }
 .storefront .modal-note { color:#53748b; font-size:12px; }
 .storefront .compare-dock { border-color:#b8d5e8; box-shadow:0 10px 45px #06395924; border-radius:14px; }
 .storefront .compare-dock .button { min-height:44px; font-size:12px; }
@@ -342,10 +341,14 @@
   .storefront .footer-contact .footer-manager-contact { min-height:52px; font-size:13px; }
   .storefront .footer-bottom { font-size:11px; }
   .storefront .footer-bottom :is(button,a) { min-height:44px; font-size:11px; }
-  .storefront .modal,.storefront .modal-wide { max-width:calc(100vw - 16px); max-height:calc(100dvh - 20px); }
+  .storefront .modal { max-width:calc(100% - 16px); max-height:calc(100dvh - 20px); }
   .storefront .modal-head { padding:16px; }
   .storefront .modal-head h2 { font-size:18px; }
   .storefront .detail-grid,.storefront .quote-grid { grid-template-columns:minmax(0,1fr); padding:18px; }
+  .storefront .compare-table { table-layout:fixed; }
+  .storefront .compare-table thead th:first-child { width:27%; }
+  .storefront .compare-table :is(th,td) { padding:10px 6px; }
+  .storefront .compare-table .button { padding-inline:5px; font-size:11px; }
   .storefront .field-grid { grid-template-columns:minmax(0,1fr); }
   .storefront .detail-notes { font-size:12px; }
   .storefront .quote-fields > .button { font-size:12px; }

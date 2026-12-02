@@ -24,7 +24,8 @@
   --dark: var(--brand-navy);
   --soft: var(--brand-soft);
 }
-html { scroll-padding-top: 115px; }
+html { scroll-padding-top: 115px; scrollbar-gutter: stable; }
+html:has(dialog:modal) { overflow: hidden; }
 body { min-width: 0; line-height: 1.8; }
 ::selection { color: var(--brand-navy); background: var(--brand-gold-light); }
 :is(button, a, input, textarea, select):focus-visible { outline: 3px solid var(--brand-blue); outline-offset: 4px; }

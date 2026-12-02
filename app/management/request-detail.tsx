@@ -35,10 +35,8 @@ export default function RequestDetail({ quote, onClose, onSaved, onSessionExpire
     || assignee !== (record.assignee || '') || followUp !== (record.follow_up_date || '');
   useEffect(() => {
     const current = dialog.current;
-    const previous = document.body.style.overflow;
     current?.showModal();
-    document.body.style.overflow = 'hidden';
-    return () => { current?.close(); document.body.style.overflow = previous; };
+    return () => current?.close();
   }, []);
   async function save(event: FormEvent) {
     event.preventDefault();
